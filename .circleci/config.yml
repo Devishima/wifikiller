@@ -3,7 +3,7 @@ version: 2.1
 jobs:
   build:
     macos:
-      xcode: 14.2.0
+      xcode: 15.2.0
     steps:
       - checkout
       

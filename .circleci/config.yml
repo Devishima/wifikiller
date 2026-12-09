@@ -2,7 +2,7 @@ version: 2.1
 
 jobs:
   build:
-     macos:
+    macos:
       xcode: 15.2.0
     resource_class: medium
     steps:
